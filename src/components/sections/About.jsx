@@ -3,7 +3,7 @@ import { RevealOnScroll } from "../RevealOnScroll";
 
 export const About = () => {
     const frontendSkills = ["React", "HTML", "CSS", "JavaScript"]
-    const backendSkills = ["Node.js", "Python", "AWS", "MongoDB", "GraphQL", "SQL"]
+    const backendSkills = ["Node.js", "Python", "MongoDB", "SQL", "PHP"]
     return (
         <section 
             id="about"
@@ -18,6 +18,26 @@ export const About = () => {
                     <p className="text-gray-300 mb-4">
                         I'm MTruong, a passionate developer with a love for creating beautiful and functional web applications. With experience in JavaScript, React, and Node.js, I enjoy turning ideas into reality through code. When I'm not coding, you can find me exploring new technologies or contributing to open-source projects.
                     </p>
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <h4 className="text-xl font-bold mb-4">Strengths</h4>
+                            <ul className="list-align text-gray-300 space-y-2">
+                                <li>Quick and logical problem-solving</li>
+                                <li>Strong teamwork skills and ability to work independently</li>
+                                <li>Patient and calm under pressure</li>  
+                                <li>Effective time management</li>
+                                <li>Able to handle high workloads; hardworking and resilient</li> 
+                             </ul>
+                        </div>
+                        <div>
+                            <h4 className="text-xl font-bold mb-4">Weaknesses</h4>
+                            <ul className="list-align text-gray-300 space-y-2">
+                                <li>Still improving and expanding technical skills</li>
+                                <li>Occasionally take on too many tasks</li>
+                            </ul>
+                        </div>
+
+                    </div>
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                         <div className="rounded-xl p-6 hover:-translate-y-1 transition-all">
                             <h3 className="text-xl font-bold mb-4">Frontend</h3>
@@ -54,7 +74,7 @@ export const About = () => {
                         <h3 className="text-xl font-bold mb-4">Education</h3>
                         <ul className="list-disc list-inside text-gray-300 space-y-2">
                             <li>
-                                <strong>IT</strong> - KIEN GIANG UNIVERSITY (2021 - 2025)
+                                <strong>Information Technology Engineer</strong> - KIEN GIANG UNIVERSITY (2021 - 2025)
                             </li>
                         </ul>
                     </div>
@@ -63,7 +83,9 @@ export const About = () => {
                         <div className="space-y-4 text-gray-300">
                             <div>
                                 <h4 className="font-semibold">intern at Mobifone (2024)</h4>
-                                <p>chi tiết</p>
+                                <p>Provided on-site technical support to end-users at headquarters, troubleshooting hardware and software issues on
+ desktops, laptops, printers.
+ Received and resolved support tickets through the internal ticketing system and direct on-site assistance.</p>
                             </div>
                         </div>
                     </div>

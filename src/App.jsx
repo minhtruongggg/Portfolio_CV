@@ -7,7 +7,7 @@ import { Home } from './components/sections/Home'
 import { About } from './components/sections/About'
 import { Projects } from './components/sections/Projects'
 import { Contact } from './components/sections/Contact'
-
+import { StarFieldBackground } from './components/StarFieldBackground'
 
 function App() {
   const [isLoaded, setIsLoaded] = useState(false);
@@ -16,6 +16,7 @@ function App() {
   return (
     <>
       {!isLoaded && <LoadingScreen onComplete={() => setIsLoaded(true)} />}
+      <StarFieldBackground />
       <div
         className={`min-h-screen transition-opacity duration-700 ${
           isLoaded ? "opacity-100" : "opacity-0"
